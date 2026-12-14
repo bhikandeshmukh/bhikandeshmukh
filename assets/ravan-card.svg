@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Ravan — autonomous e-commerce team, in development">
   <defs>
     <linearGradient id="rbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1120"/>
-      <stop offset="100%" stop-color="#221a36"/>
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#fff7ed"/>
     </linearGradient>
     <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#f97316"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#fb923c"/>
     </linearGradient>
     <style>
-      .t  { font: 800 28px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #f1f5f9; }
-      .d  { font: 400 15px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #94a3b8; }
-      .b  { font: 500 15px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #cbd5e1; }
+      .t  { font: 800 28px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #7c2d12; }
+      .d  { font: 400 15px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #9a3412; }
+      .b  { font: 500 15px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #9a3412; }
       .k  { font: 700 13px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
-      .n  { font: 600 12px 'Cascadia Code', Consolas, monospace; fill: #e2e8f0; }
+      .n  { font: 600 12px 'Cascadia Code', Consolas, monospace; fill: #7c2d12; }
       .chip { font: 600 12px 'Cascadia Code', Consolas, monospace; fill: #fdba74; }
       .dev  { animation: blink 1.4s ease-in-out infinite; }
       .comet { stroke-dasharray: 180 1820; animation: run 6s linear infinite; }
@@ -27,7 +27,7 @@
     </style>
   </defs>
 
-  <rect x="4" y="4" width="592" height="332" rx="18" fill="url(#rbg)" stroke="#3f3354" stroke-width="1.5"/>
+  <rect x="4" y="4" width="592" height="332" rx="18" fill="url(#rbg)" stroke="#fed7aa" stroke-width="1.5"/>
   <rect class="comet" x="4" y="4" width="592" height="332" rx="18" fill="none" stroke="#f97316" stroke-width="2.5" stroke-linecap="round" pathLength="2000"/>
 
   <text class="t" x="30" y="52">🔥 Ravan</text>
@@ -45,17 +45,17 @@
 
   <!-- architecture flow -->
   <g transform="translate(30 222)">
-    <rect x="0"   y="0" width="112" height="34" rx="8" fill="#1e1b2e" stroke="#3f3354"/>
+    <rect x="0"   y="0" width="112" height="34" rx="8" fill="#ffedd5" stroke="#fed7aa"/>
     <text class="n" x="56"  y="22" text-anchor="middle">adapters</text>
-    <rect x="182" y="0" width="112" height="34" rx="8" fill="#1e1b2e" stroke="#3f3354"/>
+    <rect x="182" y="0" width="112" height="34" rx="8" fill="#ffedd5" stroke="#fed7aa"/>
     <text class="n" x="238" y="22" text-anchor="middle">use cases</text>
-    <rect x="364" y="0" width="112" height="34" rx="8" fill="#1e1b2e" stroke="#3f3354"/>
+    <rect x="364" y="0" width="112" height="34" rx="8" fill="#ffedd5" stroke="#fed7aa"/>
     <text class="n" x="420" y="22" text-anchor="middle">domain</text>
     <path d="M112 17 H182 M294 17 H364" stroke="#f97316" stroke-width="2" stroke-dasharray="6 8">
       <animate attributeName="stroke-dashoffset" values="0;-14" dur="1.2s" repeatCount="indefinite"/>
     </path>
     <circle r="4" fill="#fdba74"><animateMotion dur="2.4s" repeatCount="indefinite" path="M112 17 H182"/></circle>
-    <circle r="4" fill="#c4b5fd"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M294 17 H364"/></circle>
+    <circle r="4" fill="#fb923c"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M294 17 H364"/></circle>
   </g>
 
   <g transform="translate(30 282)">

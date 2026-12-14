@@ -13,16 +13,16 @@ I build software that takes repetitive work off people's desks —<br/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=bhikanbeshmukh&label=Lifetime%20views&color=0b1120&style=for-the-badge&labelColor=1e293b" alt="Lifetime views" />
-<img src="https://img.shields.io/github/followers/bhikandeshmukh?style=for-the-badge&color=0b1120&labelColor=1e293b&label=Followers&logo=github" alt="Followers" />
-<img src="https://img.shields.io/github/stars/bhikandeshmukh?affiliations=OWNER&style=for-the-badge&color=0b1120&labelColor=1e293b&label=Stars&logo=github" alt="Stars" />
+<img src="https://komarev.com/ghpvc/?username=bhikanbeshmukh&label=Lifetime%20views&color=ea580c&style=for-the-badge&labelColor=ea580c" alt="Lifetime views" />
+<img src="https://img.shields.io/github/followers/bhikandeshmukh?style=for-the-badge&color=ea580c&labelColor=ea580c&label=Followers&logo=github" alt="Followers" />
+<img src="https://img.shields.io/github/stars/bhikandeshmukh?affiliations=OWNER&style=for-the-badge&color=ea580c&labelColor=ea580c&label=Stars&logo=github" alt="Stars" />
 
-<a href="mailto:thebhikandeshmukh@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/bhikanbeshmukh/"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPgo=" alt="LinkedIn" /></a>
-<a href="https://x.com/bhikan_deshmukh"><img src="https://img.shields.io/badge/X-1e293b?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://t.me/bhikan_deshmukh"><img src="https://img.shields.io/badge/Telegram-1e293b?style=for-the-badge&logo=telegram&logoColor=38bdf8" alt="Telegram" /></a>
-<a href="https://wa.me/918600525401"><img src="https://img.shields.io/badge/WhatsApp-1e293b?style=for-the-badge&logo=whatsapp&logoColor=22c55e" alt="WhatsApp" /></a>
-<a href="https://www.instagram.com/bhikan_deshmukh/"><img src="https://img.shields.io/badge/Instagram-1e293b?style=for-the-badge&logo=instagram&logoColor=e4405f" alt="Instagram" /></a>
+<a href="mailto:thebhikandeshmukh@gmail.com"><img src="https://img.shields.io/badge/Email-ea580c?style=for-the-badge&logo=gmail&logoColor=fff7ed" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/bhikanbeshmukh/"><img src="https://img.shields.io/badge/LinkedIn-ea580c?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPgo=" alt="LinkedIn" /></a>
+<a href="https://x.com/bhikan_deshmukh"><img src="https://img.shields.io/badge/X-ea580c?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://t.me/bhikan_deshmukh"><img src="https://img.shields.io/badge/Telegram-ea580c?style=for-the-badge&logo=telegram&logoColor=fff7ed" alt="Telegram" /></a>
+<a href="https://wa.me/918600525401"><img src="https://img.shields.io/badge/WhatsApp-ea580c?style=for-the-badge&logo=whatsapp&logoColor=fff7ed" alt="WhatsApp" /></a>
+<a href="https://www.instagram.com/bhikan_deshmukh/"><img src="https://img.shields.io/badge/Instagram-ea580c?style=for-the-badge&logo=instagram&logoColor=fff7ed" alt="Instagram" /></a>
 
 </div>
 
@@ -103,8 +103,8 @@ Published for education and authorized security testing only.
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,tailwind,go,python,kotlin&theme=dark" alt="Languages and frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=androidstudio,cloudflare,githubactions,firebase,supabase,mysql,linux,git&theme=dark" alt="Platforms and tools" />
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,tailwind,go,python,kotlin&theme=light" alt="Languages and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=androidstudio,cloudflare,githubactions,firebase,supabase,mysql,linux,git&theme=light" alt="Platforms and tools" />
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -112,11 +112,11 @@ Published for education and authorized security testing only.
 ## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=bhikandeshmukh&show_icons=true&theme=tokyonight&bg_color=0b1120&hide_border=true&include_all_commits=true" height="165" alt="Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=bhikandeshmukh&layout=compact&theme=tokyonight&bg_color=0b1120&hide_border=true&langs_count=8" height="165" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=bhikandeshmukh&show_icons=true&theme=tokyonight&bg_color=ea580c&hide_border=true&include_all_commits=true" height="165" alt="Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=bhikandeshmukh&layout=compact&theme=tokyonight&bg_color=ea580c&hide_border=true&langs_count=8" height="165" alt="Top languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=bhikandeshmukh&theme=tokyonight&background=0b1120&hide_border=true" alt="Streak" />
+  <img src="https://streak-stats.demolab.com/?user=bhikandeshmukh&theme=tokyonight&background=ea580c&hide_border=true" alt="Streak" />
 </p>
 <p align="center">
   <picture>
