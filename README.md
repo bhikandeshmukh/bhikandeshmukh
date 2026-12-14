@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Bhikan Deshmukh — Full-Stack Developer, AI Agent Builder, Freelancer since 2015" />
+  <img src="assets/header-v2.svg" width="100%" alt="Bhikan Deshmukh — Full-Stack Developer, AI Agent Builder, Freelancer since 2015" />
 </p>
 
 <table>
@@ -26,13 +26,13 @@ I build software that takes repetitive work off people's desks —<br/>
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider-v2.svg" width="100%" alt="" />
 
 ## ⚡ Featured work
 
 <p align="center">
-  <a href="https://github.com/bindalbhikan/Ultron"><img src="assets/ultron-card.svg" width="49%" alt="Ultron · Ecom Manager — live in production" /></a>
-  <img src="assets/ravan-card.svg" width="49%" alt="Ravan — autonomous e-commerce team, in development" />
+  <a href="https://github.com/bindalbhikan/Ultron"><img src="assets/ultron-card-v2.svg" width="49%" alt="Ultron · Ecom Manager — live in production" /></a>
+  <img src="assets/ravan-card-v2.svg" width="49%" alt="Ravan — autonomous e-commerce team, in development" />
 </p>
 
 <details>
@@ -86,7 +86,7 @@ I build software that takes repetitive work off people's desks —<br/>
 Published for education and authorized security testing only.
 </details>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider-v2.svg" width="100%" alt="" />
 
 ## 🧰 What I can build for you
 
@@ -98,7 +98,7 @@ Published for education and authorized security testing only.
 | 🌐 **Web apps** | Next.js + TypeScript apps, admin panels, PWAs |
 | 📱 **Android apps** | Kotlin apps, device tools, field-staff apps |
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider-v2.svg" width="100%" alt="" />
 
 ## 🛠️ Tech stack
 
@@ -107,7 +107,7 @@ Published for education and authorized security testing only.
   <img src="https://skillicons.dev/icons?i=androidstudio,cloudflare,githubactions,firebase,supabase,mysql,linux,git&theme=light" alt="Platforms and tools" />
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider-v2.svg" width="100%" alt="" />
 
 ## 📊 GitHub activity
 
@@ -134,5 +134,5 @@ Published for education and authorized security testing only.
 </table>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Thanks for visiting — let's build something that runs itself" />
+  <img src="assets/footer-v2.svg" width="100%" alt="Thanks for visiting — let's build something that runs itself" />
 </p>
